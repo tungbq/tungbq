@@ -2,11 +2,6 @@
 - I'm an experienced **DevOps Cloud Engineer** with a strong background in both on-premises and cloud platforms (Azure, AWS), CI/CD implementation, and infrastructure automation. Skilled in IaC, containerization, Kubernetes, and various DevOps tools.
 - I keep building and contributing to various **open-source** projects and building DevOps repositories for everyone to explore, learn, practice and work on DevOps efficency.
 
-**About me**
-- ♾️ DevOps Engineer | ⭐ Open-source Contributor | 📚 Always learning something new | ⚽ Football player
-- 📫 How to reach me: tung.bquang@gmail.com
-
-
 **My Projects**
 -  🚀 I'm building and maintaining [**TheDevOpsHub**](https://github.com/TheDevOpsHub) for a central DevOps learning and practical Hub (**URL:** [thedevopshub.org](https://thedevopshub.org/))
 - 🏗️ Below are my highlight repositories:
