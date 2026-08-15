@@ -2,7 +2,7 @@
 - I'm an experienced **DevOps Cloud Engineer** with a strong background in both on-premises and cloud platforms (Azure, AWS), CI/CD implementation, and infrastructure automation. Skilled in IaC, containerization, Kubernetes, and various DevOps tools.
 - I keep building and contributing to various **open-source** projects and building DevOps repositories for everyone to explore, learn, practice and work on DevOps efficency.
 
-**My Projects**
+### My Projects
 -  🚀 I'm building and maintaining [**TheDevOpsHub**](https://github.com/TheDevOpsHub) for a central DevOps learning and practical Hub (**URL:** [thedevopshub.org](https://thedevopshub.org/))
 - 🏗️ Below are my highlight repositories:
    - ➡️ [**devops-basics**](https://github.com/tungbq/devops-basics): 🚀 Practical and document place for DevOps toolchain (**URL:** [devops-basics.thedevopshub.org](https://devops-basics.thedevopshub.org/))
