@@ -6,17 +6,24 @@ About 7 years in DevOps and 8+ in software, starting in automation testing. I mo
 
 ### Experience
 
-- **Cloud migration:** web apps, APIs and databases from on-premises servers to Azure with Terraform
-- **Release pipelines:** shared Azure DevOps templates with security scans, health checks and approved promotion to production
-- **Platform migrations:** about 100 repositories to GitHub, and Jenkins jobs to Azure DevOps pipelines
-- **Observability and performance:** Dynatrace service-level dashboards and k6 load testing
+| When | Role | What I did |
+| --- | --- | --- |
+| 2024 – now | Senior DevOps Engineer | Cloud migration to Azure with Terraform, and CI/CD for .NET, Java, IIS and microservice applications |
+| 2024 | Senior DevOps Engineer | AKS platform and Azure DevOps release pipelines for a microservice web application |
+| 2021 – 2024 | Senior DevOps Engineer | Jenkins pipelines, Ansible, build speed-ups and ELK monitoring for 5G application delivery |
+| 2020 – 2021 | DevOps Engineer | CI/CD and Azure infrastructure for embedded and IoT products |
+| 2018 – 2020 | Software Engineer, test automation | Automated test frameworks for telecom devices |
 
 ### Skills
 
 | | |
 | --- | --- |
-| **At work** | Azure (App Service, Static Web Apps, Azure SQL, Front Door, Container Apps), Terraform, Azure DevOps, GitHub, Docker, PowerShell, IIS, Dynatrace, k6 |
-| **In my open-source projects** | AWS, Kubernetes, Helm, Ansible, GitHub Actions, Nginx, HAProxy, Python, Bash |
+| **Cloud and IaC** | Azure (AKS, App Service, Static Web Apps, Azure SQL, Front Door, Container Apps), Terraform, ARM templates, Ansible |
+| **CI/CD** | Azure DevOps, Jenkins, GitHub, Gerrit, Artifactory |
+| **Containers and platforms** | Kubernetes, Docker, Podman, Linux, Windows Server and IIS |
+| **Observability and quality** | Dynatrace, ELK, k6, Snyk, SonarQube, Coverity, Black Duck |
+| **Scripting** | Python, Bash, PowerShell, Groovy |
+| **In my open-source projects** | AWS, Helm, GitHub Actions, Nginx, HAProxy |
 
 ### Projects
 
