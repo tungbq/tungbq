@@ -8,7 +8,7 @@ About 7 years in DevOps and 8+ in software, starting in automation testing. I mo
 
 - **Cloud migration:** web apps, APIs and databases from on-premises servers to Azure with Terraform
 - **Release pipelines:** shared Azure DevOps templates with security scans, health checks and approved promotion to production
-- **Platform migrations:** 100+ repositories to GitHub, and Jenkins jobs to Azure DevOps pipelines
+- **Platform migrations:** about 100 repositories to GitHub, and Jenkins jobs to Azure DevOps pipelines
 - **Observability and performance:** Dynatrace service-level dashboards and k6 load testing
 
 ### Skills
