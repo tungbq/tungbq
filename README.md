@@ -2,7 +2,32 @@
 
 About 7 years in DevOps and 8+ in software, starting in automation testing. I move applications to the cloud and build the pipelines that release them.
 
-🌐 [tungbq.dev](https://tungbq.dev)
+Outside work I build free, open source DevOps material that you can read, run and reuse.
+
+### Live sites
+
+- 👤 **[tungbq.dev](https://tungbq.dev)** Portfolio: my experience and full tech stack
+- 📘 **[devops.tungbq.dev](https://devops.tungbq.dev)** DevOps Basics: learn 40+ topics, then repair ten broken systems in the labs [![Stars](https://img.shields.io/github/stars/tungbq/devops-basics?style=flat)](https://github.com/tungbq/devops-basics)
+- 🚀 **[devopsproject.tungbq.dev](https://devopsproject.tungbq.dev)** DevOps Projects: case studies built like client work, with public test runs [![Stars](https://img.shields.io/github/stars/tungbq/devops-project?style=flat)](https://github.com/tungbq/devops-project)
+- 🐳 **[devopstoolkit.tungbq.dev](https://devopstoolkit.tungbq.dev)** DevOps Toolkit: Terraform, kubectl, Helm, Ansible and the cloud CLIs in one container image [![Stars](https://img.shields.io/github/stars/tungbq/devops-toolkit?style=flat)](https://github.com/tungbq/devops-toolkit)
+- ⌨️ **[cmd.tungbq.dev](https://cmd.tungbq.dev)** Commands: a quick lookup for Linux, Git, Docker, Kubernetes and the cloud [![Stars](https://img.shields.io/github/stars/tungbq/cmd?style=flat)](https://github.com/tungbq/cmd)
+- 🧭 **[devopshub.tungbq.dev](https://devopshub.tungbq.dev)** The DevOps Hub: more labs and learning paths from [TheDevOpsHub](https://github.com/TheDevOpsHub)
+
+### New to DevOps? Start here
+
+1. **Learn** the tools with [devops-basics](https://github.com/tungbq/devops-basics)
+2. **Practise** them with [devops-practice](https://github.com/tungbq/devops-practice)
+3. **Build** something real with [devops-project](https://github.com/tungbq/devops-project)
+
+### Case studies
+
+Each one is tested on every change, and the test runs are public.
+
+- [Move a .NET app and SQL Server to Azure](https://devopsproject.tungbq.dev/case-studies/azure-dotnet-container-apps/), with every row compared
+- [Move a live PostgreSQL database](https://devopsproject.tungbq.dev/case-studies/postgres-zero-downtime-migration/) while an app keeps writing
+- [GitOps on Kubernetes](https://devopsproject.tungbq.dev/case-studies/gitops-delivery-kubernetes/) with Argo CD
+- [Secure a Linux server](https://devopsproject.tungbq.dev/case-studies/ansible-secure-linux-server/) with Ansible, attacked before and after
+- [All case studies](https://devopsproject.tungbq.dev)
 
 ### Experience
 
@@ -30,17 +55,10 @@ About 7 years in DevOps and 8+ in software, starting in automation testing. I mo
 | **Scripting** | Python, Bash, PowerShell, Groovy |
 | **In my open-source projects** | AWS, Helm, GitHub Actions, Nginx, HAProxy |
 
-### Projects
+### More open source
 
-- [**devops-basics**](https://github.com/tungbq/devops-basics): practical docs for the DevOps toolchain ([devops.tungbq.dev](https://devops.tungbq.dev))
-- [**devops-project**](https://github.com/tungbq/devops-project): DevOps projects to level up your skills
-- [**devops-practice**](https://github.com/tungbq/devops-practice): hands-on DevOps exercises
 - [**AWSHub**](https://github.com/tungbq/AWSHub): AWS service notes and learning resources
-- [**devops-toolkit**](https://github.com/tungbq/devops-toolkit): an all-in-one DevOps container image
 - [**K8sHub**](https://github.com/tungbq/K8sHub): Kubernetes deployment samples
-- [**cmd**](https://github.com/tungbq/cmd): my command line bookmarks ([cmd.tungbq.dev](https://cmd.tungbq.dev))
+- [**aws-lab-with-terraform**](https://github.com/tungbq/aws-lab-with-terraform): AWS labs written in Terraform
+- [**claudebox**](https://github.com/tungbq/claudebox): a small container image for working with Claude Code
 - [All my repositories](https://github.com/tungbq/repos/blob/main/README.md)
-
----
-
-More DevOps samples and demos: [TheDevOpsHub](https://github.com/TheDevOpsHub)
