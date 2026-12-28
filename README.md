@@ -34,10 +34,10 @@ Each one is tested on every change, and the test runs are public.
 | When | Role | What I did |
 | --- | --- | --- |
 | 2024 – now | Senior DevOps Engineer | Cloud migration to Azure with Terraform, and CI/CD for .NET, Java, IIS and microservice applications |
-| 2024 | Senior DevOps Engineer | AKS platform and Azure DevOps release pipelines for a microservice web application |
-| 2021 – 2024 | Senior DevOps Engineer | Jenkins pipelines, Ansible, build speed-ups and ELK monitoring for 5G application delivery |
-| 2020 – 2021 | DevOps Engineer | CI/CD and Azure infrastructure for embedded and IoT products |
-| 2018 – 2020 | Software Engineer, test automation | Automated test frameworks for telecom devices |
+| 2024 | Senior DevOps Engineer | Managed Azure and AKS infrastructure for a microservice application, monitoring with Prometheus and Grafana, and release branches in GitLab CI |
+| 2021 – 2024 | Senior DevOps Engineer | Jenkins pipelines, Ansible, faster builds and Elastic Stack monitoring for a telecom product, and helping to lead the DevOps team |
+| 2019 – 2022 | DevOps Engineer | Jenkins build and release system for embedded and IoT products, on Docker and Azure |
+| 2018 – 2019 | Software Engineer, test automation | Automated tests for VoIP phones |
 
 ### Certifications
 
@@ -49,11 +49,11 @@ Each one is tested on every change, and the test runs are public.
 | | |
 | --- | --- |
 | **Cloud and IaC** | Azure (AKS, App Service, Static Web Apps, Azure SQL, Front Door, Container Apps), Terraform, ARM templates, Ansible |
-| **CI/CD** | Azure DevOps, Jenkins, GitHub, Gerrit, Artifactory |
-| **Containers and platforms** | Kubernetes, Docker, Podman, Linux, Windows Server and IIS |
-| **Observability and quality** | Dynatrace, ELK, k6, Snyk, SonarQube, Coverity, Black Duck |
+| **CI/CD** | Azure DevOps, Jenkins, GitHub, GitLab CI, Gerrit, Artifactory |
+| **Containers and platforms** | Kubernetes, Docker, Podman, Linux, Windows Server and IIS, Nginx, HAProxy |
+| **Observability and quality** | Dynatrace, Prometheus, Grafana, ELK, k6, Snyk, SonarQube, Coverity, Black Duck |
 | **Scripting** | Python, Bash, PowerShell, Groovy |
-| **In my open-source projects** | AWS, Helm, GitHub Actions, Nginx, HAProxy |
+| **In my open-source projects** | AWS, Helm, GitHub Actions |
 
 ### More open source
 
