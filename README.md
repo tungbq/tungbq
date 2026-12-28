@@ -14,6 +14,11 @@ About 7 years in DevOps and 8+ in software, starting in automation testing. I mo
 | 2020 – 2021 | DevOps Engineer | CI/CD and Azure infrastructure for embedded and IoT products |
 | 2018 – 2020 | Software Engineer, test automation | Automated test frameworks for telecom devices |
 
+### Certifications
+
+- [Microsoft Certified: Azure Solutions Architect Expert](https://learn.microsoft.com/en-us/users/tungbuiquang-5990/credentials/77c0b3746256243a) (AZ-305)
+- [Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/en-us/users/tungbuiquang-5990/credentials/a221ca7896546063) (AZ-104)
+
 ### Skills
 
 | | |
