@@ -31,13 +31,17 @@ Each one is tested on every change, and the test runs are public.
 
 ### Experience
 
-| When | Role | What I did |
-| --- | --- | --- |
-| 2024 – now | Senior DevOps Engineer | Cloud migration to Azure with Terraform, and CI/CD for .NET, Java, IIS and microservice applications |
-| 2024 | Senior DevOps Engineer | Managed Azure and AKS infrastructure for a microservice application, monitoring with Prometheus and Grafana, and release branches in GitLab CI |
-| 2021 – 2024 | Senior DevOps Engineer | Jenkins pipelines, Ansible, faster builds and Elastic Stack monitoring for a telecom product, and helping to lead the DevOps team |
-| 2019 – 2022 | DevOps Engineer | Jenkins build and release system for embedded and IoT products, on Docker and Azure |
-| 2018 – 2019 | Software Engineer, test automation | Automated tests for VoIP phones |
+2024 – now · **Senior DevOps Engineer, cloud and on-premises**<br>Manage and maintain both on-premises and Azure infrastructure, and the CI/CD for .NET, IIS, Java and microservice applications. Migrate applications to Azure with Terraform, and Jenkins pipelines to Azure DevOps.<br>`Azure` `Container Apps` `Terraform` `Azure DevOps` `IIS` `Dynatrace` `Snyk` `PowerShell`
+
+2024 · **Senior DevOps Engineer, cloud web platforms**<br>Three client projects: Azure and AKS infrastructure for a microservice application, monitoring and HTTPS access for a test environment, and versioned release branches for a platform with many services.<br>`AKS` `Azure DevOps` `GitLab CI` `Prometheus` `Grafana` `HAProxy`
+
+2021 – 2024 · **Senior DevOps Engineer, telecom product**<br>Jenkins pipelines in a shared library, build agents set up with Ansible, faster builds, and Elastic Stack monitoring. Reviewed code and helped lead the DevOps team.<br>`Jenkins` `Groovy` `Python` `Ansible` `Docker` `Artifactory` `Elastic Stack`
+
+2019 – 2022 · **DevOps Engineer, embedded and IoT products**<br>A large Jenkins build and release system in an international team, with Docker build environments on Azure. Also wrote tests that ran every night on real devices.<br>`Jenkins` `Gerrit` `Terraform` `Azure` `Docker` `SonarQube` `Coverity`
+
+2018 – 2019 · **Software Engineer, test automation**<br>Automated tests for VoIP desk phones, connected to Jenkins.<br>`Java` `Python` `Robot Framework` `Selenium` `Bash`
+
+[Full experience on tungbq.dev](https://tungbq.dev/#experience)
 
 ### Certifications
 
